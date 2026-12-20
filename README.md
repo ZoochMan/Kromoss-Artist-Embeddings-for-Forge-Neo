@@ -65,6 +65,9 @@ The smoke check loads the real table and verifies `concat` gives `[1, 14, 4096]`
 `blend` gives `[1, 13, 4096]`, and empty/zero-strength inputs remain
 `[1, 12, 4096]`.
 
+## Minor Disclaimer
+This is my first Github project, so let me know if there is any glaring issues with this in the pull requests!
+
 ## Upstream and weights license
 
 The loader and prefix behavior are based on the standalone inference logic in
